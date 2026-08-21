@@ -1,16 +1,28 @@
-# React + Vite
+# CNN Image Classifier — Interactive Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An interactive React app that classifies uploaded images using a pretrained Vision Transformer (ViT) model, with an animated visualization of how a CNN pipeline processes an image layer by layer.
 
-Currently, two official plugins are available:
+## Features
+- Drag-and-drop or upload any image
+- Real-time image classification via Hugging Face Inference API (google/vit-base-patch16-224)
+- Animated CNN pipeline visualization (Input → Conv2D → ReLU → Pooling → Flatten → Dense → Output)
+- Confidence score display with top prediction + alternative possibilities
+- Clean, modern dark-themed UI
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- React 19 + Vite
+- Hugging Face Inference API (Vision Transformer model)
+- Custom CSS animations
 
-## React Compiler
+## How to Run
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
+Add your Hugging Face API token to a `.env` file:
+\`\`\`
+VITE_HF_TOKEN=your_token_here
+\`\`\`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Author
+**Ratul** — CSE Student, Chittagong Independent University
